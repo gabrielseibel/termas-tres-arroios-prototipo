@@ -1,7 +1,7 @@
 # Protótipo: reserva de cabanas
 
 Estudo **não oficial** para apresentar à Termas Três Arroios uma plataforma de reserva online.
-Cabanas, preços, hóspedes e pagamentos são **fictícios**. A marca e as ilustrações foram criadas para este estudo.
+Cabanas, preços, hóspedes e pagamentos são **fictícios**. A marca e as imagens em 3D foram criadas para este estudo, inspiradas nas cabanas do local.
 
 - Cliente: busca por data, página da cabana, calendário, pagamento simulado e confirmação.
 - Equipe: calendário, reserva manual, bloqueio, chegadas, preços e números.
@@ -15,6 +15,6 @@ Os dados ficam no navegador de quem testa. Não há servidor, coleta de dados ne
 
 ## Trocar pelos dados reais
 
-Edite `js/dados.js`. Para usar fotos, coloque os arquivos em `img/` e liste-os no campo `fotos` da cabana.
+Edite `js/dados.js`. Para usar fotos, salve cada uma em `img/` como `nome-800.webp` e `nome-1440.webp` e use o `nome` no campo `fotos`.
 
-Fonte: Alegreya Sans (licença OFL, em `fontes/LICENSE.txt`).
+Fontes: Sansita e Asap (licença OFL, em `fontes/LICENSE.txt`).
