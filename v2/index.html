@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Entre na Termas em 360° (protótipo)</title>
+<meta name="description" content="Protótipo de demonstração, não oficial. Cenário em 3D inspirado na Termas Três Arroios.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#2A0F08">
+<meta property="og:title" content="Entre na Termas antes de reservar">
+<meta property="og:description" content="Protótipo não oficial em 360°, com preços e reservas fictícios.">
+<meta property="og:image" content="https://gabrielseibel.github.io/termas-tres-arroios-prototipo/v2/capa.jpg">
+<link rel="icon" href="../img/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="v2.css">
+</head>
+<body>
+<main id="palco" data-modo="mapa">
+ <picture id="aerea"><img alt="Vista aérea ilustrada do parque, com piscinas, fila de cabanas de madeira, chalés em círculo e morro de mata"></picture>
+ <video id="voo" muted playsinline preload="none" aria-hidden="true"></video>
+ <canvas id="visor" tabindex="0" role="img" aria-label="Vista em 360 graus. Arraste ou use as setas para olhar em volta."></canvas>
+ <div id="veu"></div>
+ <div id="pinos"></div>
+ <header><a class="logo" href="../"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4 45L32 6L60 45" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="square"/><g fill="none" stroke="#F2B632" stroke-width="4.6" stroke-linecap="round"><path d="M26 32q3-3.4 6 0t6 0"/><path d="M20 43q3-3.4 6 0t6 0t6 0t6 0"/><path d="M14 54q3-3.4 6 0t6 0t6 0t6 0t6 0t6 0"/></g></svg><span>Três Arroios<small>Protótipo não oficial</small></span></a>
+ <div class="ferr"><button id="bNoite" aria-pressed="false">Noite</button><button id="bSom" aria-pressed="false">Som</button><button id="bGiro" aria-pressed="false" hidden>Mover</button></div></header>
+ <div id="titulo"><h1>Toque onde você quer estar</h1><p>Arraste o mapa, escolha um ponto e voe até lá.</p></div>
+ <p id="dica" aria-live="polite"></p>
+ <section id="barra" aria-live="polite"></section>
+</main>
+<dialog id="folha"></dialog>
+<noscript>Esta experiência precisa de JavaScript.</noscript>
+<script type="module" src="v2.js"></script>
+</body>
+</html>

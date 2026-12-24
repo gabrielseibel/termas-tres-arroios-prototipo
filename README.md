@@ -18,3 +18,11 @@ Os dados ficam no navegador de quem testa. Não há servidor, coleta de dados ne
 Edite `js/dados.js`. Para usar fotos, salve cada uma em `img/` como `nome-800.webp` e `nome-1440.webp` e use o `nome` no campo `fotos`.
 
 Fontes: Sansita e Asap (licença OFL, em `fontes/LICENSE.txt`).
+
+## Versão 2 (`v2/`)
+
+Experiência imersiva: mapa aéreo, voo até a cabana e vista em 360° com toque, giroscópio e som. O cenário em 3D foi montado a partir da planta visível em imagem de satélite e de fotos públicas do local. Abre em `/v2/`.
+
+## Fotos reais
+
+`js/fotos.js` aponta para fotos hospedadas no site oficial da Termas. Elas não são copiadas para cá e precisam de autorização antes de um uso definitivo.
