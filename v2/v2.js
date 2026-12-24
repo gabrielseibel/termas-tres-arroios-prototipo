@@ -9,7 +9,7 @@ const L={
  piscina:{nome:'Dentro da piscina',frase:'Água termal até os ombros.',tipos:['casal','filhos','familia'],noite:true,fotos:'piscinas',som:'agua'},
 };
 const desde=ts=>Math.min(...ts.map(t=>{const x=D.tipo(t);return D.estado().precos[t]?.semana??x.semana;}));
-const TEM_NOITE=false;
+const TEM_NOITE=true;
 let andou=0,ox=0,oy=0,modo='mapa',aqui=null,noite=false,yaw=0,pitch=0,fov=70,fovAlvo=70,vy=0,vp=0,tocou=false,t0=0,vapor=0;
 const b={ini:D.proximo(5),pessoas:2};b.fim=soma(b.ini,2);
 
